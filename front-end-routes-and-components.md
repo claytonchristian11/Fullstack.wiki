@@ -1,3 +1,0 @@
-# Front End Routes
-
-# Components
