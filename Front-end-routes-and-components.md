@@ -3,7 +3,7 @@ Components are organized as follows
 * `Root`
   * `App`
     * `NavBar`
-    * `main componennt`
+    * main component
     * `footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`.
@@ -18,9 +18,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `ProfileComponent` 
   * `SongIndex`
     * `SongIndexItem`
-*`/songs/new`
+* `/songs/new`
   * `UploadSong`
-*`/songs/:songid`
+* `/songs/:songid`
   * `PlaySong`
 
 
