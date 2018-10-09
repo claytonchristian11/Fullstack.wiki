@@ -2,32 +2,32 @@
  
   This project is a clone of SoundCloud, the audio distribution platform that enables users to upload, promote, and share audio. 
  
-  ###  Hosting on Heroku
-  ###  A production README
+  ###  1. Hosting on Heroku
+  ###  2. A production README
 *  Must be a whole overview of the project written in good english
-  ###  New account creation, login, and guest/demo login (3 days)
+  ###  3. New account creation, login, and guest/demo login (3 days)
 *  Users can sign up, login, logout
 *  Demo login is accessable and works 
 *  Users must be logged in for certain features (uploading music, seeing stream)
-  ###  Song CRUD (2.5 days)
+  ###  4. Song CRUD (2.5 days)
 *  Logged in users can upload a song with artwork, album, and artist
 *  Anyone can see songs uploaded 
-  ###  Playing songs with progress bar with continuous play (2 days) 
+  ###  5. Playing songs with progress bar with continuous play (2 days) 
 *  Song plays continuously 
 *  Progress bar move along with real time
 *  Functionality for pause, next song, and previous song
 *  Songs continue playing when moving pages
-  ###  Comments (0.5 days)
+  ###  6. Comments (0.5 days)
 *  Logged in users can post comments on songs 
 *  Anyone can view all comments on a song
-  ###  User pages (0.5 days)
+  ###  7. User pages (0.5 days)
 *  Every user has a page with a description, picture, and music interests
 *  Must be logged in as right user to edit page
 *  Anyone can view a user page
-  ###  Bonus: Wave Forms (1 day)
+  ###  8. Bonus: Wave Forms (1 day)
 *  Wave forms act as playin progress bar for songs
 *  Wave forms are accurate to song frequencies
-  ###  Bonus: Playlists (0.5 days)
+  ###  9. Bonus: Playlists (0.5 days)
 *  Logged in users can create playlists and add songs to them
 *  Anyone can listen to playlists
 *  Shuffle song functionality 
