@@ -5,19 +5,19 @@
       1: {
         id: 1,
         songName: "under the bridge",
-        audioUrl: randomurl123456.mp3
+        audioUrl: randomurl123456.mp3,
         albumId: 2
       },
       2: {
         id: 2,
         songName: "kamikaze",
-        audioUrl: randomurl788910.mp3
+        audioUrl: randomurl788910.mp3,
         albumId: 3
       },
       3: {
         id: 3,
         songName: "blackbird",
-        audioUrl: randomurl1112131.mp3
+        audioUrl: randomurl1112131.mp3,
         albumId: 5
       }
     },
