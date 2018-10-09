@@ -14,13 +14,13 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/stream`
   * `SongIndex` 
     * `SongIndexItem`
-* `/users/:userid`
+* `/users/:userId`
   * `ProfileComponent` 
   * `SongIndex`
     * `SongIndexItem`
 * `/songs/new`
   * `UploadSong`
-* `/songs/:songid`
+* `/songs/:songId`
   * `PlaySong`
 
 
