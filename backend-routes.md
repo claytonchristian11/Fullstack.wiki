@@ -21,7 +21,6 @@
 * `DELETE api/comments/:id` - delete comment
 ### `playlists`
 * `GET api/playlists/:id` - returns playlist
-* `POST api/playlists/:id` - add song to playlist
+* `PATCH api/playlists/:id` - add/remove song to playlist
 * `POST api/playlists` - create playlist
-* `DELETE api/playlists/:id` - remove song from playlist
 
