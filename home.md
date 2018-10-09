@@ -5,4 +5,4 @@ Welcome to the SoundCloud wiki!
  + [database schema](https://github.com/claytonchristian11/Fullstack/wiki/database-schema)
  + [front end routes and components](https://github.com/claytonchristian11/Fullstack/wiki/front-end-routes-and-components)
  + [backend routes](https://github.com/claytonchristian11/Fullstack/wiki/backend-routes)
- + [sample state](https://github.com/claytonchristian11/Fullstack/wiki/state)
+ + [sample state](https://github.com/claytonchristian11/Fullstack/wiki/sample-state)
