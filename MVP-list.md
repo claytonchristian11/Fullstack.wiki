@@ -12,8 +12,8 @@
   ###  Song CRUD (2.5 days)
 *  Logged in users can upload a song with artwork, album, and artist
 *  Anyone can see songs uploaded 
-  ###  Playing songs with progress bar with continuous play
-*  Song plays continuously (2 days) 
+  ###  Playing songs with progress bar with continuous play (2 days) 
+*  Song plays continuously 
 *  Progress bar move along with real time
 *  Functionality for pause, next song, and previous song
 *  Songs continue playing when moving pages
