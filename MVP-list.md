@@ -2,8 +2,8 @@
  
   This project is a clone of SoundCloud, the audio distribution platform that enables users to upload, promote, and share audio. 
  
-  ###  1. Hosting on Heroku
-  ###  2. A production README
+  ###  1. Hosting on Heroku (0.5 days)
+  ###  2. A production README (0.5 days)
 *  Must be a whole overview of the project written in good english
   ###  3. New account creation, login, and guest/demo login (3 days)
 *  Users can sign up, login, logout
