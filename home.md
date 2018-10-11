@@ -1,8 +1,8 @@
-Welcome to the SoundCloud wiki!
+Welcome to the CloudSounds wiki!
 
-[Live link to CloudSounds](https://cloudsounds.herokuapp.com/#/)
+[Heroku Link](https://cloudsounds.herokuapp.com/#/)
 
-# SoundCloud Proposal
+# CloudSounds Proposal
  + [MVP list](https://github.com/claytonchristian11/Fullstack/wiki/MVP-List)
  + [database schema](https://github.com/claytonchristian11/Fullstack/wiki/database-schema)
  + [front end routes and components](https://github.com/claytonchristian11/Fullstack/wiki/front-end-routes-and-components)
