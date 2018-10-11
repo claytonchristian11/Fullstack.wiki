@@ -1,6 +1,6 @@
 Welcome to the SoundCloud wiki!
 
-[Heroku Link (not yet live)](https://cloudsounds.herokuapp.com/#/)
+[Live link to CloudSounds](https://cloudsounds.herokuapp.com/#/)
 
 # SoundCloud Proposal
  + [MVP list](https://github.com/claytonchristian11/Fullstack/wiki/MVP-List)
